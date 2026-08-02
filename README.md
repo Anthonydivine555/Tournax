@@ -1,4 +1,4 @@
-# Dream League Tournament Arena
+# Tournament X Arena
 
 A complete frontend-only tournament platform UI built with Next.js App Router and TailwindCSS.
 

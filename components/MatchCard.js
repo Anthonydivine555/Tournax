@@ -40,7 +40,7 @@ export default function MatchCard({ match, showActions = false }) {
         <div className="flex-1 text-center">
           <p className="text-sm font-semibold text-white truncate">{match.playerA.name}</p>
           {isCompleted && (
-            <p className={`text-lg font-bold mt-1 ${match.winner === match.playerA.id ? 'text-emerald-400' : 'text-slate-400'}`}>
+            <p className={`text-lg font-bold mt-1 ${match.winner === match.playerA.id ? 'text-[var(--brand-400)]' : 'text-slate-400'}`}>
               {match.playerA.score}
             </p>
           )}
@@ -55,7 +55,7 @@ export default function MatchCard({ match, showActions = false }) {
         <div className="flex-1 text-center">
           <p className="text-sm font-semibold text-white truncate">{match.playerB.name}</p>
           {isCompleted && (
-            <p className={`text-lg font-bold mt-1 ${match.winner === match.playerB.id ? 'text-emerald-400' : 'text-slate-400'}`}>
+            <p className={`text-lg font-bold mt-1 ${match.winner === match.playerB.id ? 'text-[var(--brand-400)]' : 'text-slate-400'}`}>
               {match.playerB.score}
             </p>
           )}
@@ -66,7 +66,7 @@ export default function MatchCard({ match, showActions = false }) {
         <div className="mt-4 pt-3 border-t border-white/5 flex gap-2">
           <Link 
             href={`/match/${match.id}`}
-            className="flex-1 text-center py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-medium transition-all"
+            className="flex-1 text-center py-2 rounded-lg bg-[var(--brand-600)] hover:bg-[var(--brand-400)] text-white text-sm font-medium transition-all"
           >
             Submit Result
           </Link>

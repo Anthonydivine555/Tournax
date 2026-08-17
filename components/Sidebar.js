@@ -32,13 +32,13 @@ export default function Sidebar() {
               href={link.href}
               className={`flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all ${
                 isActive 
-                  ? 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20' 
+                  ? 'bg-[rgba(255,90,31,0.1)] border border-[rgba(255,90,31,0.2)] text-[var(--brand-400)]' 
                   : 'text-slate-400 hover:text-white hover:bg-white/5'
               }`}
             >
               <Icon className="w-5 h-5" />
               {link.label}
-              {isActive && <div className="ml-auto w-1.5 h-1.5 rounded-full bg-emerald-500" />}
+              {isActive && <div className="ml-auto w-1.5 h-1.5 rounded-full bg-[var(--brand-400)]" />}
             </Link>
           )
         })}

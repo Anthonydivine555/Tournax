@@ -59,11 +59,11 @@ export default function AdminPage() {
 
   const getStatusBadge = (status) => {
     const styles = {
-      active: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30',
+      active: 'bg-[rgba(255,90,31,0.2)] text-[var(--brand-400)] border-[rgba(255,90,31,0.3)]',
       suspended: 'bg-red-500/20 text-red-400 border-red-500/30',
       pending: 'bg-amber-500/20 text-amber-400 border-amber-500/30',
       under_review: 'bg-blue-500/20 text-blue-400 border-blue-500/30',
-      resolved: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30',
+      resolved: 'bg-[rgba(255,90,31,0.2)] text-[var(--brand-400)] border-[rgba(255,90,31,0.3)]',
       open: 'bg-red-500/20 text-red-400 border-red-500/30'
     }
     return styles[status] || styles.active
@@ -88,9 +88,9 @@ export default function AdminPage() {
               <h1 className="text-3xl font-bold text-white mb-1">Admin Panel</h1>
               <p className="text-slate-400">Manage users, tournaments, and disputes</p>
             </div>
-            <div className="flex items-center gap-2 px-3 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/20">
-              <UserCheck className="w-4 h-4 text-emerald-400" />
-              <span className="text-sm text-emerald-400 font-medium">Admin Access</span>
+            <div className="flex items-center gap-2 px-3 py-2 rounded-lg bg-[rgba(255,90,31,0.1)] border border-[rgba(255,90,31,0.2)]">
+              <UserCheck className="w-4 h-4 text-[var(--brand-400)]" />
+              <span className="text-sm text-[var(--brand-400)] font-medium">Admin Access</span>
             </div>
           </div>
 
@@ -104,7 +104,7 @@ export default function AdminPage() {
                   onClick={() => setActiveTab(tab.id)}
                   className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                     activeTab === tab.id 
-                      ? 'bg-emerald-600 text-white' 
+                      ? 'bg-[var(--brand-600)] text-white' 
                       : 'text-slate-400 hover:text-white'
                   }`}
                 >
@@ -163,7 +163,7 @@ export default function AdminPage() {
                           <tr key={user.id} className="hover:bg-white/5 transition-colors">
                             <td className="px-6 py-4">
                               <div className="flex items-center gap-3">
-                                <div className="w-8 h-8 rounded-full bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center text-white text-xs font-bold">
+                                <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[var(--brand-400)] to-[var(--brand-600)] flex items-center justify-center text-white text-xs font-bold">
                                   {user.name.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase()}
                                 </div>
                                 <div>
@@ -307,7 +307,7 @@ export default function AdminPage() {
                             </td>
                             <td className="px-6 py-4">
                               <div className="flex items-center gap-2">
-                                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center text-white text-[10px] font-bold">
+                                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-[var(--brand-400)] to-[var(--brand-600)] flex items-center justify-center text-white text-[10px] font-bold">
                                   {dispute.reportedBy.substring(0, 2).toUpperCase()}
                                 </div>
                                 <span className="text-sm text-slate-400">{dispute.reportedBy}</span>

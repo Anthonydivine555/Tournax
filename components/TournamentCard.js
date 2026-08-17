@@ -13,7 +13,7 @@ export default function TournamentCard({ tournament, showJoinButton = true }) {
   const getStatusColor = () => {
     if (isOngoing) return 'bg-blue-500/20 text-blue-400 border-blue-500/30'
     if (isFull) return 'bg-amber-500/20 text-amber-400 border-amber-500/30'
-    return 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30'
+    return 'text-[var(--brand-300)] bg-[rgba(255,90,31,0.05)] border-[var(--brand-300)]'
   }
 
   const getStatusText = () => {
@@ -42,7 +42,7 @@ export default function TournamentCard({ tournament, showJoinButton = true }) {
             }`} />
           </div>
           <div>
-            <h3 className="font-semibold text-white group-hover:text-emerald-400 transition-colors">{tournament.name}</h3>
+            <h3 className="font-semibold text-white group-hover:text-[var(--brand-400)] transition-colors">{tournament.name}</h3>
             <p className="text-xs text-slate-400">{tournament.organizer}</p>
           </div>
         </div>
@@ -60,7 +60,7 @@ export default function TournamentCard({ tournament, showJoinButton = true }) {
         </div>
         <div className="bg-white/5 rounded-lg p-2.5">
           <p className="text-xs text-slate-500 mb-1">Prize Pool</p>
-          <p className="text-sm font-semibold text-emerald-400">${tournament.prizePool.toLocaleString()}</p>
+          <p className="text-sm font-semibold text-[var(--brand-400)]">${tournament.prizePool.toLocaleString()}</p>
         </div>
       </div>
 
@@ -77,7 +77,7 @@ export default function TournamentCard({ tournament, showJoinButton = true }) {
             className={`h-full rounded-full transition-all ${
               fillPercentage >= 90 ? 'bg-amber-500' :
               fillPercentage >= 70 ? 'bg-emerald-500' :
-              'bg-emerald-600'
+              'bg-[var(--brand-400)]'
             }`}
             style={{ width: `${fillPercentage}%` }}
           />
@@ -96,7 +96,7 @@ export default function TournamentCard({ tournament, showJoinButton = true }) {
             className={`flex items-center gap-1 px-4 py-2 rounded-lg text-sm font-medium transition-all ${
               isFull 
                 ? 'bg-white/5 text-slate-400 cursor-not-allowed' 
-                : 'bg-emerald-600 hover:bg-emerald-500 text-white hover:shadow-lg hover:shadow-emerald-500/25'
+                : 'bg-[var(--brand-600)] hover:bg-[var(--brand-400)] text-white hover:shadow-lg hover:shadow-[rgba(255,90,31,0.2)]'
             }`}
           >
             {isFull ? 'Full' : 'Details'}

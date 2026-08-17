@@ -10,6 +10,9 @@
   --brand-600: #e63606;
   --brand-700: #cc3000;
   --brand-400: #ff5a1f;
+  --brand-300: #ff7a4d;
+  --brand-200: #ff8f66;
+  --brand-100: #ffa07a ;
 }
 
 html {
@@ -72,7 +75,7 @@ body {
 
   .hover-lift:hover {
     transform: translateY(-4px);
-    box-shadow: 0 20px 40px -10px rgba(16, 185, 129, 0.2);
+    box-shadow: 0 20px 40px -10px rgba(255, 90, 31, 0.2);
   }
 
   .animate-shimmer {

@@ -64,7 +64,7 @@ export default function TournamentLobbyPage() {
               <p className="text-slate-400">Find and join competitive tournaments</p>
             </div>
             <div className="flex items-center gap-2 text-sm text-slate-400">
-              <Trophy className="w-4 h-4 text-emerald-400" />
+              <Trophy className="w-4 h-4 text-[var(--brand-400)]" />
               <span>{tournaments.length} tournaments available</span>
             </div>
           </div>
@@ -79,7 +79,7 @@ export default function TournamentLobbyPage() {
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Search tournaments..."
-                  className="w-full pl-11 pr-4 py-2.5 rounded-lg bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500/50 focus:ring-2 focus:ring-emerald-500/20 transition-all"
+                  className="w-full pl-11 pr-4 py-2.5 rounded-lg bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-[var(--brand-400)] focus:ring-2 focus:ring-[rgba(255,90,31,0.2)] transition-all"
                 />
               </div>
 
@@ -87,7 +87,7 @@ export default function TournamentLobbyPage() {
                 <button 
                   onClick={() => setShowFilters(!showFilters)}
                   className={`flex items-center gap-2 px-4 py-2.5 rounded-lg border transition-all ${
-                    showFilters ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-400' : 'bg-white/5 border-white/10 text-slate-400 hover:text-white'
+                    showFilters ? 'bg-[rgba(255,90,31,0.1)] border-[rgba(255,90,31,0.2)] text-[var(--brand-400)]' : 'bg-white/5 border-white/10 text-slate-400 hover:text-white'
                   }`}
                 >
                   <SlidersHorizontal className="w-4 h-4" />
@@ -103,7 +103,7 @@ export default function TournamentLobbyPage() {
                   <select 
                     value={statusFilter}
                     onChange={(e) => setStatusFilter(e.target.value)}
-                    className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white focus:outline-none focus:border-emerald-500/50"
+                    className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white focus:outline-none focus:border-[var(--brand-400)]"
                   >
                     <option value="all">All Statuses</option>
                     <option value="waiting">Open</option>
@@ -116,7 +116,7 @@ export default function TournamentLobbyPage() {
                   <select 
                     value={sortBy}
                     onChange={(e) => setSortBy(e.target.value)}
-                    className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white focus:outline-none focus:border-emerald-500/50"
+                    className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white focus:outline-none focus:border-[var(--brand-400)]"
                   >
                     <option value="startDate">Start Date</option>
                     <option value="prizePool">Prize Pool</option>
@@ -148,7 +148,7 @@ export default function TournamentLobbyPage() {
                     {tournament.status === 'waiting' && tournament.currentPlayers < tournament.maxPlayers ? (
                       <button 
                         onClick={() => handleJoin(tournament)}
-                        className="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-medium transition-all hover:shadow-lg hover:shadow-emerald-500/25"
+                        className="px-4 py-2 rounded-lg bg-[var(--brand-600)] hover:bg-[var(--brand-400)] text-white text-sm font-medium transition-all hover:shadow-lg hover:shadow-[rgba(255,90,31,0.2)]"
                       >
                         Join Now
                       </button>

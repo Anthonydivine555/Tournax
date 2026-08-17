@@ -115,7 +115,7 @@ export default function TournamentDetailPage() {
                   <div className="flex flex-col gap-3 lg:text-right">
                     <div className="glass-card rounded-xl p-4">
                       <p className="text-xs text-slate-500 mb-1">Prize Pool</p>
-                      <p className="text-3xl font-bold text-emerald-400">${tournament.prizePool.toLocaleString()}</p>
+                      <p className="text-3xl font-bold text-[var(--brand-400)]">${tournament.prizePool.toLocaleString()}</p>
                     </div>
                     <div className="glass-card rounded-xl p-4">
                       <p className="text-xs text-slate-500 mb-1">Entry Fee</p>
@@ -173,7 +173,7 @@ export default function TournamentDetailPage() {
                     onClick={() => setActiveTab(tab)}
                     className={`px-4 py-2 rounded-lg text-sm font-medium transition-all capitalize ${
                       activeTab === tab 
-                        ? 'bg-emerald-600 text-white' 
+                        ? 'bg-[var(--brand-600)] text-white' 
                         : 'text-slate-400 hover:text-white'
                     }`}
                   >
@@ -234,7 +234,7 @@ export default function TournamentDetailPage() {
                       <div className="space-y-3">
                         {registeredPlayers.slice(0, 8).map((player, index) => (
                           <div key={player.id} className="flex items-center gap-3">
-                            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center text-white text-xs font-bold">
+                            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[var(--brand-400)] to-[var(--brand-700)] flex items-center justify-center text-white text-xs font-bold">
                               {player.avatar}
                             </div>
                             <div className="flex-1 min-w-0">
@@ -284,7 +284,7 @@ export default function TournamentDetailPage() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                     {registeredPlayers.map((player, index) => (
                       <div key={player.id} className="flex items-center gap-3 p-3 rounded-lg bg-white/5 hover:bg-white/10 transition-colors">
-                        <div className="w-10 h-10 rounded-full bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center text-white text-sm font-bold">
+                        <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--brand-400)]  to-[var(--brand-600)]  flex items-center justify-center text-white text-sm font-bold">
                           {player.avatar}
                         </div>
                         <div className="flex-1 min-w-0">

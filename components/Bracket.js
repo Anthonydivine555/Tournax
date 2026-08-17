@@ -14,7 +14,7 @@ export default function Bracket({ matches, tournament }) {
   const getPlayerDisplay = (player, isWinner) => {
     if (!player.name) return <span className="text-slate-600">TBD</span>
     return (
-      <span className={`text-sm font-medium ${isWinner ? 'text-emerald-400' : 'text-white'}`}>
+      <span className={`text-sm font-medium ${isWinner ? 'text-[var(--brand-400)]' : 'text-white'}`}>
         {player.name}
       </span>
     )
@@ -23,7 +23,7 @@ export default function Bracket({ matches, tournament }) {
   const getScoreDisplay = (score, isWinner) => {
     if (score === null || score === undefined) return <span className="text-slate-600">-</span>
     return (
-      <span className={`text-sm font-bold ${isWinner ? 'text-emerald-400' : 'text-slate-400'}`}>
+      <span className={`text-sm font-bold ${isWinner ? 'text-[var(--brand-400)]' : 'text-slate-400'}`}>
         {score}
       </span>
     )
@@ -54,7 +54,7 @@ export default function Bracket({ matches, tournament }) {
                       <div key={match.id} className="w-56">
                         <div className="glass-card rounded-lg overflow-hidden">
                           <div className={`p-3 border-b border-white/5 flex items-center justify-between ${
-                            isCompleted && playerAWon ? 'bg-emerald-500/5' : ''
+                            isCompleted && playerAWon ? 'bg-[rgba(255,90,31,0.08)]' : ''
                           }`}>
                             <div className="flex-1 min-w-0">
                               {getPlayerDisplay(match.playerA, playerAWon && isCompleted)}
@@ -64,7 +64,7 @@ export default function Bracket({ matches, tournament }) {
                             </div>
                           </div>
                           <div className={`p-3 flex items-center justify-between ${
-                            isCompleted && playerBWon ? 'bg-emerald-500/5' : ''
+                            isCompleted && playerBWon ? 'bg-[rgba(255,90,31,0.08)]' : ''
                           }`}>
                             <div className="flex-1 min-w-0">
                               {getPlayerDisplay(match.playerB, playerBWon && isCompleted)}

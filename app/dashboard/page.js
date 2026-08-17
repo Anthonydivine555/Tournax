@@ -49,7 +49,7 @@ export default function DashboardPage() {
       value: `$${currentUser.stats.earnings.toLocaleString()}`, 
       icon: TrendingUp, 
       color: 'from-emerald-500/20 to-emerald-600/20',
-      iconColor: 'text-emerald-400',
+      iconColor: 'text-[var(--brand-400)]',
       change: '+$1,200'
     },
     { 
@@ -74,14 +74,14 @@ export default function DashboardPage() {
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
               <div>
                 <h1 className="text-3xl font-bold text-white mb-1">
-                  Welcome back, <span className="text-emerald-400">{currentUser.name.split(' ')[0]}</span>
+                  Welcome back, <span className="text-[var(--brand-400)]">{currentUser.name.split(' ')[0]}</span>
                 </h1>
                 <p className="text-slate-400">Here's what's happening in your arena today</p>
               </div>
               <div className="flex items-center gap-3">
-                <div className="flex items-center gap-2 px-3 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/20">
-                  <Award className="w-4 h-4 text-emerald-400" />
-                  <span className="text-sm font-medium text-emerald-400">{currentUser.stats.rank}</span>
+                <div className="flex items-center gap-2 px-3 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30">
+                  <Award className="w-4 h-4 text-amber-400" />
+                  <span className="text-sm font-medium text-amber-400">{currentUser.stats.rank}</span>
                 </div>
                 <div className="flex items-center gap-2 px-3 py-2 rounded-lg bg-white/5 border border-white/10">
                   <Zap className="w-4 h-4 text-amber-400" />
@@ -111,7 +111,7 @@ export default function DashboardPage() {
                       <div className={`w-10 h-10 rounded-lg bg-gradient-to-br ${stat.color} flex items-center justify-center`}>
                         <Icon className={`w-5 h-5 ${stat.iconColor}`} />
                       </div>
-                      <span className="text-xs font-medium text-emerald-400">{stat.change}</span>
+                      <span className="text-xs font-medium text-emerald-500">{stat.change}</span>
                     </div>
                     <p className="text-2xl font-bold text-white mb-1">{stat.value}</p>
                     <p className="text-sm text-slate-400">{stat.label}</p>
@@ -137,20 +137,20 @@ export default function DashboardPage() {
               <div className="glass-card rounded-xl p-6 h-full">
                 <h3 className="text-lg font-semibold text-white mb-4">Quick Actions</h3>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                  <Link href="/tournaments" className="flex flex-col items-center gap-2 p-4 rounded-xl bg-white/5 hover:bg-emerald-500/10 border border-white/10 hover:border-emerald-500/30 transition-all group">
-                    <Swords className="w-6 h-6 text-emerald-400 group-hover:scale-110 transition-transform" />
+                  <Link href="/tournaments" className="flex flex-col items-center gap-2 p-4 rounded-xl bg-white/5 hover:bg-[rgba(255,90,31,0.2)] border border-white/10 hover:border-[var(--brand-300)] transition-all group">
+                    <Swords className="w-6 h-6 text-[var(--brand-400)] group-hover:scale-110 transition-transform" />
                     <span className="text-sm font-medium text-white">Join Tournament</span>
                   </Link>
-                  <Link href="/wallet" className="flex flex-col items-center gap-2 p-4 rounded-xl bg-white/5 hover:bg-emerald-500/10 border border-white/10 hover:border-emerald-500/30 transition-all group">
-                    <TrendingUp className="w-6 h-6 text-emerald-400 group-hover:scale-110 transition-transform" />
+                  <Link href="/wallet" className="flex flex-col items-center gap-2 p-4 rounded-xl bg-white/5 hover:bg-[rgba(255,90,31,0.2)] border border-white/10 hover:border-[var(--brand-300)] transition-all group">
+                    <TrendingUp className="w-6 h-6 text-[var(--brand-400)] group-hover:scale-110 transition-transform" />
                     <span className="text-sm font-medium text-white">View Wallet</span>
                   </Link>
-                  <Link href="/profile" className="flex flex-col items-center gap-2 p-4 rounded-xl bg-white/5 hover:bg-emerald-500/10 border border-white/10 hover:border-emerald-500/30 transition-all group">
-                    <Trophy className="w-6 h-6 text-emerald-400 group-hover:scale-110 transition-transform" />
+                  <Link href="/profile" className="flex flex-col items-center gap-2 p-4 rounded-xl bg-white/5 hover:bg-[rgba(255,90,31,0.2)] border border-white/10 hover:border-[var(--brand-300)] transition-all group">
+                    <Trophy className="w-6 h-6 text-[var(--brand-400)] group-hover:scale-110 transition-transform" />
                     <span className="text-sm font-medium text-white">My Stats</span>
                   </Link>
-                  <Link href="/tournaments" className="flex flex-col items-center gap-2 p-4 rounded-xl bg-white/5 hover:bg-emerald-500/10 border border-white/10 hover:border-emerald-500/30 transition-all group">
-                    <Clock className="w-6 h-6 text-emerald-400 group-hover:scale-110 transition-transform" />
+                  <Link href="/tournaments" className="flex flex-col items-center gap-2 p-4 rounded-xl bg-white/5 hover:bg-[rgba(255,90,31,0.2)] border border-white/10 hover:border-[var(--brand-300)] transition-all group">
+                    <Clock className="w-6 h-6 text-[var(--brand-400)] group-hover:scale-110 transition-transform" />
                     <span className="text-sm font-medium text-white">History</span>
                   </Link>
                 </div>
@@ -162,7 +162,7 @@ export default function DashboardPage() {
           <div className="mb-8">
             <div className="flex items-center justify-between mb-4">
               <h2 className="text-xl font-bold text-white">Active Tournaments</h2>
-              <Link href="/tournaments" className="text-sm text-emerald-400 hover:text-emerald-300 flex items-center gap-1 transition-colors">
+              <Link href="/tournaments" className="text-sm text-[var(--brand-400)] hover:text-emerald-300 flex items-center gap-1 transition-colors">
                 View All <ChevronRight className="w-4 h-4" />
               </Link>
             </div>
@@ -193,7 +193,7 @@ export default function DashboardPage() {
           <div>
             <div className="flex items-center justify-between mb-4">
               <h2 className="text-xl font-bold text-white">Your Upcoming Matches</h2>
-              <Link href="/profile" className="text-sm text-emerald-400 hover:text-emerald-300 flex items-center gap-1 transition-colors">
+              <Link href="/profile" className="text-sm text-[var(--brand-400)] hover:text-emerald-300 flex items-center gap-1 transition-colors">
                 View All <ChevronRight className="w-4 h-4" />
               </Link>
             </div>

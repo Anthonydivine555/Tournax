@@ -29,11 +29,11 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link href="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[var(--brand)] to-emerald-700 flex items-center justify-center">
                 <Trophy className="w-5 h-5 text-white" />
               </div>
-              <span className="text-xl font-bold bg-gradient-to-r from-emerald-400 to-emerald-600 bg-clip-text text-transparent">
-                Dream League
+              <span className="text-xl font-bold bg-gradient-to-r from-[var(--brand-400)] to-[var(--brand-600)] bg-clip-text text-transparent">
+                TournaX
               </span>
             </Link>
 
@@ -43,7 +43,7 @@ export default function Navbar() {
               </Link>
               <Link 
                 href="/register" 
-                className="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-medium transition-all hover:shadow-lg hover:shadow-emerald-500/25"
+                className="px-4 py-2 rounded-lg bg-[var(--brand-600)] hover:bg-[var(--brand)] text-white text-sm font-medium transition-all hover:shadow-lg hover:shadow-[var(--brand)]/25"
               >
                 Get Started
               </Link>
@@ -61,7 +61,7 @@ export default function Navbar() {
         {mobileMenuOpen && (
           <div className="md:hidden bg-slate-900 border-t border-white/5 px-4 py-4 space-y-3">
             <Link href="/login" className="block text-slate-300 hover:text-white py-2">Sign In</Link>
-            <Link href="/register" className="block text-emerald-400 hover:text-emerald-300 py-2">Get Started</Link>
+            <Link href="/register" className="block text-[var(--brand-400)] hover:text-[var(--brand-300)] py-2">Get Started</Link>
           </div>
         )}
       </nav>
@@ -73,11 +73,11 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <Link href="/dashboard" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[var(--brand)] to-emerald-700 flex items-center justify-center">
               <Trophy className="w-5 h-5 text-white" />
             </div>
-            <span className="text-xl font-bold bg-gradient-to-r from-emerald-400 to-emerald-600 bg-clip-text text-transparent hidden sm:block">
-              Dream League
+            <span className="text-xl font-bold bg-gradient-to-r from-[var(--brand-400)] to-[var(--brand-600)] bg-clip-text text-transparent hidden sm:block">
+              TournaX
             </span>
           </Link>
 
@@ -91,7 +91,7 @@ export default function Navbar() {
                   href={link.href}
                   className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium transition-all ${
                     isActive 
-                      ? 'bg-emerald-500/10 text-emerald-400' 
+                      ? 'bg-[rgba(255,90,31,0.08)] text-[var(--brand-400)]' 
                       : 'text-slate-400 hover:text-white hover:bg-white/5'
                   }`}
                 >
@@ -123,7 +123,7 @@ export default function Navbar() {
                   </div>
                   <div className="max-h-64 overflow-y-auto">
                     {notifications.map((notif) => (
-                      <div key={notif.id} className={`p-3 border-b border-white/5 hover:bg-white/5 transition-colors ${!notif.read ? 'bg-emerald-500/5' : ''}`}>
+                      <div key={notif.id} className={`p-3 border-b border-white/5 hover:bg-white/5 transition-colors ${!notif.read ? 'bg-[var(--brand-500)]/5' : ''}`}>
                         <p className="text-sm text-slate-300">{notif.message}</p>
                         <p className="text-xs text-slate-500 mt-1">{notif.time}</p>
                       </div>
@@ -134,7 +134,7 @@ export default function Navbar() {
             </div>
 
             <Link href="/profile" className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center text-white text-sm font-bold">
+              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[var(--brand)] to-emerald-700 flex items-center justify-center text-white text-sm font-bold">
                 {currentUser.avatar}
               </div>
               <span className="text-sm text-slate-300 hidden lg:block">{currentUser.name}</span>

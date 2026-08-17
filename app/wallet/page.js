@@ -93,8 +93,8 @@ export default function WalletPage() {
               <div className="glass-card rounded-2xl p-6 sm:p-8 mb-6">
                 <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
                   <div className="flex items-center gap-4">
-                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500/20 to-emerald-600/20 border border-emerald-500/20 flex items-center justify-center">
-                      <Wallet className="w-8 h-8 text-emerald-400" />
+                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[rgba(255,90,31,0.2)] to-[rgba(255,90,31,0.1)] border  border-[rgba(255,90,31,0.2)] flex items-center justify-center">
+                      <Wallet className="w-8 h-8 text-[var(--brand-400)]" />
                     </div>
                     <div>
                       <p className="text-sm text-slate-400 mb-1">Available Balance</p>
@@ -107,7 +107,7 @@ export default function WalletPage() {
                   <div className="flex gap-3">
                     <button 
                       onClick={() => setDepositModalOpen(true)}
-                      className="flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold transition-all hover:shadow-lg hover:shadow-emerald-500/25"
+                      className="flex items-center gap-2 px-6 py-3 rounded-xl bg-[var(--brand-600)] hover:bg-[var(--brand-400)] text-white font-semibold transition-all hover:shadow-lg hover:shadow-[rgba(255,90,31,0.2)]"
                     >
                       <ArrowDownRight className="w-5 h-5" />
                       Deposit
@@ -154,7 +154,7 @@ export default function WalletPage() {
                         onClick={() => setFilter(f)}
                         className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all capitalize ${
                           filter === f 
-                            ? 'bg-emerald-600 text-white' 
+                            ? 'bg-[var(--brand-600)] text-white' 
                             : 'bg-white/5 text-slate-400 hover:text-white'
                         }`}
                       >
@@ -311,7 +311,7 @@ export default function WalletPage() {
                 required
                 value={amount}
                 onChange={(e) => setAmount(e.target.value)}
-                className="w-full pl-11 pr-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500/50 focus:ring-2 focus:ring-emerald-500/20 transition-all"
+                className="w-full pl-11 pr-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-[var(--brand-400)] focus:ring-2 focus:ring-[rgba(255,90,31,0.2)] transition-all"
                 placeholder="0.00"
               />
             </div>
@@ -320,7 +320,7 @@ export default function WalletPage() {
 
           <div>
             <label className="block text-sm font-medium text-slate-300 mb-2">Withdrawal Method</label>
-            <select className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white focus:outline-none focus:border-emerald-500/50">
+            <select className="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-white focus:outline-none focus:[var(--brand-400)]">
               <option>Bank Transfer</option>
               <option>PayPal</option>
               <option>Cryptocurrency</option>
@@ -335,7 +335,7 @@ export default function WalletPage() {
 
           <button
             type="submit"
-            className="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold transition-all hover:shadow-lg hover:shadow-emerald-500/25"
+            className="w-full py-3 rounded-xl bg-[var(--brand-600)] hover:bg-[var(--brand-400)] text-white font-semibold transition-all hover:shadow-lg hover:shadow-[rgba(255,90,31,0.2)]"
           >
             Request Withdrawal
           </button>

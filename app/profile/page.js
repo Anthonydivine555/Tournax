@@ -36,7 +36,7 @@ export default function ProfilePage() {
           {/* Profile Header */}
           <div className="glass-card rounded-2xl p-6 sm:p-8 mb-6">
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
-              <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center text-white text-2xl font-bold shadow-lg shadow-emerald-500/20">
+              <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-[var(--brand-400)] to-[var(--brand-600)] flex items-center justify-center text-white text-2xl font-bold shadow-lg shadow-[rgba(255,90,31,0.2)]">
                 {currentUser.avatar}
               </div>
               <div className="flex-1">
@@ -71,7 +71,7 @@ export default function ProfilePage() {
                 onClick={() => setActiveTab(tab)}
                 className={`px-4 py-2 rounded-lg text-sm font-medium transition-all capitalize ${
                   activeTab === tab 
-                    ? 'bg-emerald-600 text-white' 
+                    ? 'bg-[var(--brand-600)] text-white' 
                     : 'text-slate-400 hover:text-white'
                 }`}
               >
@@ -121,12 +121,12 @@ export default function ProfilePage() {
                   <div className="glass-card rounded-xl p-6">
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="text-lg font-semibold text-white">Rank Progress</h3>
-                      <span className="text-sm text-emerald-400 font-medium">{currentUser.stats.rankPoints} RP</span>
+                      <span className="text-sm text-[var(--brand-400)] font-medium">{currentUser.stats.rankPoints} RP</span>
                     </div>
                     <div className="relative mb-2">
                       <div className="h-3 bg-white/10 rounded-full overflow-hidden">
                         <div 
-                          className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-emerald-400 transition-all"
+                          className="h-full rounded-full bg-gradient-to-r from-[var(--brand-400)] to-[var(--brand-600)] transition-all"
                           style={{ width: '65%' }}
                         />
                       </div>
@@ -143,7 +143,7 @@ export default function ProfilePage() {
                       <h3 className="text-lg font-semibold text-white">Recent Matches</h3>
                       <button 
                         onClick={() => setActiveTab('history')}
-                        className="text-sm text-emerald-400 hover:text-emerald-300 flex items-center gap-1 transition-colors"
+                        className="text-sm text-[var(--brand-400)] hover:text-[var(--brand-300)] flex items-center gap-1 transition-colors"
                       >
                         View All <ChevronRight className="w-4 h-4" />
                       </button>
@@ -330,7 +330,7 @@ export default function ProfilePage() {
                     { icon: Zap, title: 'Win Streak', desc: 'Win 5 matches in a row', unlocked: true, color: 'from-blue-500/20 to-blue-600/20' },
                     { icon: Star, title: 'Rising Star', desc: 'Reach Platinum rank', unlocked: true, color: 'from-purple-500/20 to-purple-600/20' },
                     { icon: Shield, title: 'Veteran', desc: 'Play 100 matches', unlocked: false, color: 'from-slate-500/20 to-slate-600/20' },
-                    { icon: TrendingUp, title: 'Big Earner', desc: 'Earn $10,000 total', unlocked: true, color: 'from-emerald-500/20 to-emerald-600/20' },
+                    { icon: TrendingUp, title: 'Big Earner', desc: 'Earn $10,000 total', unlocked: true, color: 'from-[var(--brand-400)]/20 to-[var(--brand-600)]/20' },
                     { icon: Award, title: 'Champion', desc: 'Reach Champion rank', unlocked: false, color: 'from-slate-500/20 to-slate-600/20' },
                   ].map((achievement, i) => {
                     const Icon = achievement.icon
@@ -347,7 +347,7 @@ export default function ProfilePage() {
                         <h4 className="text-sm font-semibold text-white mb-1">{achievement.title}</h4>
                         <p className="text-xs text-slate-400">{achievement.desc}</p>
                         {achievement.unlocked && (
-                          <span className="inline-block mt-3 px-2 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-[10px] font-medium">
+                          <span className="inline-block mt-3 px-2 py-1 rounded-full bg-[rgba(255,90,31,0.2)] text-[var(--brand-400)] text-[10px] font-medium">
                             Unlocked
                           </span>
                         )}

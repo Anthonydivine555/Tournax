@@ -76,7 +76,7 @@ export default function Navbar() {
             <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[var(--brand)] to-emerald-700 flex items-center justify-center">
               <Trophy className="w-5 h-5 text-white" />
             </div>
-            <span className="text-xl font-bold bg-gradient-to-r from-[var(--brand-400)] to-[var(--brand-600)] bg-clip-text text-transparent hidden sm:block">
+            <span className="text-xl font-bold bg-gradient-to-r from-[var(--brand-400)] to-[var(--brand-600)] bg-clip-text text-transparent sm:block">
               TournaX
             </span>
           </Link>
@@ -134,7 +134,7 @@ export default function Navbar() {
             </div>
 
             <Link href="/profile" className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[var(--brand)] to-emerald-700 flex items-center justify-center text-white text-sm font-bold">
+              <div className="w-8 h-8 rounded-full bg-[var(--brand-400)] flex items-center justify-center text-white text-sm font-bold">
                 {currentUser.avatar}
               </div>
               <span className="text-sm text-slate-300 hidden lg:block">{currentUser.name}</span>

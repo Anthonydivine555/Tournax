@@ -64,12 +64,12 @@ export default function ProfilePage() {
           </div>
 
           {/* Tabs */}
-          <div className="flex gap-1 mb-6 bg-white/5 rounded-xl p-1 w-fit">
+          <div className="flex mb-6 bg-white/5 rounded-xl w-fit">
             {['overview', 'stats', 'history', 'achievements'].map((tab) => (
               <button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`px-4 py-2 rounded-lg text-sm font-medium transition-all capitalize ${
+                className={`px-3.5 md:px-4 py-2 rounded-lg text-sm font-medium transition-all capitalize ${
                   activeTab === tab 
                     ? 'bg-[var(--brand-600)] text-white' 
                     : 'text-slate-400 hover:text-white'

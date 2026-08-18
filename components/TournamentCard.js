@@ -25,7 +25,7 @@ export default function TournamentCard({ tournament, showJoinButton = true }) {
   return (
     <div className="glass-card rounded-xl p-5 hover-lift group">
       <div className="flex items-start justify-between mb-4">
-        <div className="flex items-center gap-3">
+        <div className="flex items-start gap-3">
           <div className={`w-10 h-10 rounded-lg flex items-center justify-center ${
             tournament.image === 'championship' ? 'bg-amber-500/20' :
             tournament.image === 'diamond' ? 'bg-blue-500/20' :
@@ -41,7 +41,7 @@ export default function TournamentCard({ tournament, showJoinButton = true }) {
               'text-emerald-400'
             }`} />
           </div>
-          <div>
+          <div className="min-h-[60px]">
             <h3 className="font-semibold text-white group-hover:text-[var(--brand-400)] transition-colors">{tournament.name}</h3>
             <p className="text-xs text-slate-400">{tournament.organizer}</p>
           </div>
@@ -51,7 +51,7 @@ export default function TournamentCard({ tournament, showJoinButton = true }) {
         </span>
       </div>
 
-      <p className="text-sm text-slate-400 mb-4 line-clamp-2">{tournament.description}</p>
+      <p className="text-sm text-slate-400 mb-4 line-clamp-2 min-h-[40px]">{tournament.description}</p>
 
       <div className="grid grid-cols-2 gap-3 mb-4">
         <div className="bg-white/5 rounded-lg p-2.5">
@@ -102,6 +102,28 @@ export default function TournamentCard({ tournament, showJoinButton = true }) {
             {isFull ? 'Full' : 'Details'}
             <ArrowRight className="w-4 h-4" />
           </Link>
+        )}
+        {!showJoinButton && (
+          
+          tournament.status === 'waiting' && tournament.currentPlayers < tournament.maxPlayers ? (
+            <button 
+              onClick={() => handleJoin(tournament)}
+              className="px-4 py-2 rounded-lg bg-[var(--brand-600)] hover:bg-[var(--brand-400)] text-white text-sm font-medium transition-all hover:shadow-lg hover:shadow-[rgba(255,90,31,0.2)]"
+            >
+              Join Now
+            </button>
+          ) : tournament.status === 'full' ? (
+            <span className="px-4 py-2 rounded-lg bg-white/5 text-slate-400 text-sm font-medium cursor-not-allowed">
+              Full
+            </span>
+          ) : (
+            <Link 
+              href={`/tournaments/${tournament.id}`}
+              className="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium transition-all"
+            >
+              Watch Live
+            </Link>
+          )
         )}
       </div>
     </div>

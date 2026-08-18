@@ -144,27 +144,7 @@ export default function TournamentLobbyPage() {
               {filteredTournaments.map((tournament) => (
                 <div key={tournament.id} className="relative">
                   <TournamentCard tournament={tournament} showJoinButton={false} />
-                  <div className="absolute bottom-5 right-5">
-                    {tournament.status === 'waiting' && tournament.currentPlayers < tournament.maxPlayers ? (
-                      <button 
-                        onClick={() => handleJoin(tournament)}
-                        className="px-4 py-2 rounded-lg bg-[var(--brand-600)] hover:bg-[var(--brand-400)] text-white text-sm font-medium transition-all hover:shadow-lg hover:shadow-[rgba(255,90,31,0.2)]"
-                      >
-                        Join Now
-                      </button>
-                    ) : tournament.status === 'full' ? (
-                      <span className="px-4 py-2 rounded-lg bg-white/5 text-slate-400 text-sm font-medium cursor-not-allowed">
-                        Full
-                      </span>
-                    ) : (
-                      <Link 
-                        href={`/tournaments/${tournament.id}`}
-                        className="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium transition-all"
-                      >
-                        Watch Live
-                      </Link>
-                    )}
-                  </div>
+                
                 </div>
               ))}
             </div>
@@ -176,7 +156,7 @@ export default function TournamentLobbyPage() {
               action={
                 <button 
                   onClick={() => { setStatusFilter('all'); setSearchQuery('') }}
-                  className="px-4 py-2 rounded-lg bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-500 transition-colors"
+                  className="px-4 py-2 rounded-lg bg-[var(--brand-600)] hover:bg-[var(--brand-400)] text-white text-sm font-medium transition-colors"
                 >
                   Clear Filters
                 </button>
@@ -227,7 +207,7 @@ export default function TournamentLobbyPage() {
               </button>
               <button 
                 onClick={confirmJoin}
-                className="flex-1 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-medium transition-all hover:shadow-lg hover:shadow-emerald-500/25"
+                className="flex-1 py-3 rounded-xl bg-[var(--brand-600)] hover:bg-[var(--brand-400)] text-white font-medium transition-all hover:shadow-lg hover:shadow-[rgba(255,90,31,0.2)]"
               >
                 Confirm Join
               </button>

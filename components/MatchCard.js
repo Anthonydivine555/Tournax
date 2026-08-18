@@ -38,7 +38,7 @@ export default function MatchCard({ match, showActions = false }) {
 
       <div className="flex items-center justify-between">
         <div className="flex-1 text-center">
-          <p className="text-sm font-semibold text-white truncate">{match.playerA.name}</p>
+          <p className="text-sm font-semibold text-white max-sm:w-20 max-sm:truncate">{match.playerA.name}</p>
           {isCompleted && (
             <p className={`text-lg font-bold mt-1 ${match.winner === match.playerA.id ? 'text-[var(--brand-400)]' : 'text-slate-400'}`}>
               {match.playerA.score}
@@ -53,7 +53,7 @@ export default function MatchCard({ match, showActions = false }) {
         </div>
 
         <div className="flex-1 text-center">
-          <p className="text-sm font-semibold text-white truncate">{match.playerB.name}</p>
+          <p className="text-sm font-semibold text-white max-sm:w-20 max-sm:truncate">{match.playerB.name}</p>
           {isCompleted && (
             <p className={`text-lg font-bold mt-1 ${match.winner === match.playerB.id ? 'text-[var(--brand-400)]' : 'text-slate-400'}`}>
               {match.playerB.score}

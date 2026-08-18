@@ -90,7 +90,7 @@ export default function WalletPage() {
           ) : (
             <>
               {/* Balance Card */}
-              <div className="glass-card rounded-2xl p-6 sm:p-8 mb-6">
+              <div className="glass-card rounded-2xl p-4 sm:p-8 mb-6">
                 <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
                   <div className="flex items-center gap-4">
                     <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[rgba(255,90,31,0.2)] to-[rgba(255,90,31,0.1)] border  border-[rgba(255,90,31,0.2)] flex items-center justify-center">
@@ -147,7 +147,7 @@ export default function WalletPage() {
               <div className="glass-card rounded-2xl p-6">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
                   <h3 className="text-lg font-semibold text-white">Transaction History</h3>
-                  <div className="flex gap-2">
+                  <div className="flex gap-2 flex-wrap">
                     {['all', 'deposit', 'prize', 'entry_fee', 'withdrawal'].map((f) => (
                       <button
                         key={f}
@@ -167,7 +167,7 @@ export default function WalletPage() {
                 {filteredTransactions.length > 0 ? (
                   <div className="space-y-3">
                     {filteredTransactions.map((tx) => (
-                      <div key={tx.id} className="flex items-center gap-4 p-4 rounded-xl bg-white/5 hover:bg-white/10 transition-colors">
+                      <div key={tx.id} className="flex items-center gap-4 p-3 md:p-4 rounded-xl bg-white/5 hover:bg-white/10 transition-colors">
                         <div className={`w-10 h-10 rounded-lg flex items-center justify-center ${
                           tx.type === 'deposit' ? 'bg-emerald-500/10' :
                           tx.type === 'prize' ? 'bg-amber-500/10' :

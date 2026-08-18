@@ -181,7 +181,7 @@ export default function DashboardPage() {
                 title="No Active Tournaments" 
                 description="Check back later for new tournaments to join."
                 action={
-                  <Link href="/tournaments" className="px-4 py-2 rounded-lg bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-500 transition-colors">
+                  <Link href="/tournaments" className="px-4 py-2 rounded-lg bg-[var(--brand-400)] text-white text-sm font-medium hover:bg-[var(--brand-600)] transition-colors">
                     Browse All
                   </Link>
                 }
@@ -193,7 +193,7 @@ export default function DashboardPage() {
           <div>
             <div className="flex items-center justify-between mb-4">
               <h2 className="text-xl font-bold text-white">Your Upcoming Matches</h2>
-              <Link href="/profile" className="text-sm text-[var(--brand-400)] hover:text-emerald-300 flex items-center gap-1 transition-colors">
+              <Link href="/profile" className="text-sm text-[var(--brand-400)] hover:text-[var(--brand-600)] flex items-center gap-1 transition-colors">
                 View All <ChevronRight className="w-4 h-4" />
               </Link>
             </div>
@@ -216,7 +216,7 @@ export default function DashboardPage() {
                 title="No Upcoming Matches" 
                 description="Join a tournament to get matched with opponents."
                 action={
-                  <Link href="/tournaments" className="px-4 py-2 rounded-lg bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-500 transition-colors">
+                  <Link href="/tournaments" className="px-4 py-2 rounded-lg bg-[var(--brand-400)] text-white text-sm font-medium hover:bg-[var(--brand-600)] transition-colors">
                     Find Tournament
                   </Link>
                 }
